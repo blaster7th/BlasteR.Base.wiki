@@ -1,4 +1,5 @@
 Copyright (C) 2018 Srdjan Rudic
+
 Email: blaster7th@gmail.com
 
 This library is free software: you can redistribute it and/or modify
